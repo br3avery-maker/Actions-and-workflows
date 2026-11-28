@@ -30,3 +30,7 @@
 ## License and development
 
 Our original software is [MIT licensed](LICENSE). See [third-party notices](THIRD_PARTY_NOTICES.md) and [our AI-assisted development and attribution-correction notice](AI-DEVELOPMENT.md). Contributions and good-faith corrections are welcome.
+
+## Research contributions
+
+Start with [research intake](research/README.md), the [bibliography](research/BIBLIOGRAPHY.md), and [project issue #1](https://github.com/br3avery-maker/Actions-and-workflows/issues/1). The research collection is separate from executable workflows; queued references are not verified capabilities.

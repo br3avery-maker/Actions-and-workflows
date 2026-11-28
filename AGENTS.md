@@ -24,3 +24,7 @@ Apply the owner-approved MIT default to original contributions we have the right
 ## Authority and safety
 
 Discussion/inspection is not blanket implementation authority. No new repository, signer secret, schedule, Nostr event, APK publication, public deployment, deletion, or permission change without the relevant explicit authorization; an owner may separately authorize using this template for new repositories. Do not export sensitive source material into a public issue. Keep this AGENTS.md short; project-specific details belong in PROJECT.md.
+
+## Research intake
+
+For research contributions, start at [research/README.md](research/README.md) and update the shared [bibliography](research/BIBLIOGRAPHY.md). The intake-specific cleanup rule applies only to fully processed disposable donor copies in `research/donors/`; no other deletion authority follows from it.

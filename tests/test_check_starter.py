@@ -1,4 +1,3 @@
-import shutil
 import tempfile
 import unittest
 from pathlib import Path
@@ -9,9 +8,7 @@ class StarterChecks(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
-        source = Path(__file__).resolve().parents[1]
-        for name in REQUIRED:
-            shutil.copy2(source / name, self.root / name)
+        # Tests exercise a deliberately unfinished synthetic starter, not the\n        # derived project's live documentation (which must become complete).\n        def field(key):\n            return '{{FILL:' + key + '}}\\n<!-- FILL:' + key + ' | DISCOVER: synthetic source | ACCEPT: synthetic value -->\\n'\n        for name in REQUIRED:\n            body = '# Synthetic fixture\\n\\n'\n            if name == 'PROJECT.md':\n                body += '## Scope\\n' + field('scope')\n            elif name == 'UI.md':\n                body += '**Interface scope:** ' + field('ui-scope')\n                body += '**Scope evidence:** ' + field('ui-scope-evidence')\n            elif name == 'CAPABILITIES.md':\n                body += '| Capability | State |\\n|---|---|\\n| ' + field('capability-name').splitlines()[0] + ' | Unknown |\\n' + field('capability-name').splitlines()[1] + '\\n'\n            elif name in FILLED_DOCS:\n                body += field('fixture-' + name.removesuffix('.md').lower().replace('_', '-'))\n            else:\n                body += 'Fixture document.\\n'\n            (self.root / name).write_text(body, encoding='utf-8')
 
     def tearDown(self):
         self.temp.cleanup()

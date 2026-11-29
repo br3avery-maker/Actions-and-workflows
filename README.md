@@ -1,17 +1,12 @@
-# {{FILL:project-title}}
-<!-- FILL:project-title | DISCOVER: current user request, canonical project issue, or existing product README. | ACCEPT: actual project name; do not invent a product. -->
+# Actions and Workflows
 
-<!-- FILL:purpose | DISCOVER: current user-authored request or accepted project definition. | ACCEPT: 1-3 sentences describing what the project does, not aspirational features. -->
-{{FILL:purpose}}
+A research and development repository for reusable GitHub Actions, workflows and adoption templates. Its current deliverable is a research intake and bibliography; executable library capabilities are not yet implemented.
 
-<!-- FILL:project-state | DISCOVER: current implementation/CI/release evidence and accepted task scope. | ACCEPT: precise state with source locator; never imply code exists from this scaffold. -->
-**State:** {{FILL:project-state}}
+**State:** Research intake in development; see [issue #1](https://github.com/br3avery-maker/Actions-and-workflows/issues/1) and [research instructions](research/README.md).
 
-<!-- FILL:status | DISCOVER: actual repository files, commits, test and release evidence. | ACCEPT: one evidence-qualified state: planned / in-development / tested-in-source / runtime-tested / published, plus source/date. -->
-**Verified current status:** {{FILL:status}}
+**Verified current status:** Source-inspected research scaffold and 47 queued reference links; no Action capability or consumer runtime is verified. Initial intake candidate `307f63d437778514ae3fbf2b8cc40481197f8c4f`.
 
-<!-- FILL:entrypoint | DISCOVER: source tree, build configuration, or executable entrypoints. | ACCEPT: path and real command, or explicit 'not implemented (GAP-id)' if absent. -->
-**Start here:** {{FILL:entrypoint}}
+**Start here:** [Research intake](research/README.md) and [bibliography](research/BIBLIOGRAPHY.md). Executable library not implemented ([GAP-001](GAPS.md)).
 
 - Project requirements: [PROJECT.md](PROJECT.md)
 - Agent operating instructions: [AGENTS.md](AGENTS.md)

@@ -4,11 +4,7 @@ Every capability must map to real exported code, a dependent app or consumer, te
 
 | API or capability | Source path / export | Consumer or usage example | Test evidence | State |
 | --- | --- | --- | --- | --- |
-| {{FILL:capability-name}} | {{FILL:capability-source}} | {{FILL:capability-consumer}} | {{FILL:capability-evidence}} | Unknown |
-<!-- FILL:capability-name | DISCOVER: actual exported implementation, or record missing code as GAP. | ACCEPT: real API name, not guessed. -->
-<!-- FILL:capability-source | DISCOVER: source file and symbol, pinned to revision. | ACCEPT: navigable path and export. -->
-<!-- FILL:capability-consumer | DISCOVER: existing consumer/test example. | ACCEPT: exact use site or explicit 'not yet consumer-tested' with GAP. -->
-<!-- FILL:capability-evidence | DISCOVER: relevant tests, failures and runtime. | ACCEPT: command, revision and precise outcome. -->
+| Starter documentation checker (inherited tooling; not a library Action) | [`scan`](scripts/check_starter.py) and [.github/workflows/starter-readiness.yml](.github/workflows/starter-readiness.yml) | Existing starter-readiness workflow runs template and ready checks | [Run 46202880467](https://github.com/br3avery-maker/Actions-and-workflows/actions/runs/46202880467): template passed; ready failed on inherited blanks at `307f63d`. | Source-inspected; partial CI |
 
 ## Integration boundaries
 A module's existence does not prove it is imported, connected, state-persistent, or used in a real client. Record all four stages separately when relevant.

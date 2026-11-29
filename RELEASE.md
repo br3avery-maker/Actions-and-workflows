@@ -1,13 +1,10 @@
 # Release and publication controls
 
-<!-- FILL:artifact | DISCOVER: build artifacts, output formats, release names, versions and hashes. | ACCEPT: exact deliverable identity or evidence-backed 'not yet produced' with GAP. -->
-**Artifact identity:** {{FILL:artifact}}
+**Artifact identity:** No release artifact exists in the inspected repository tree/release listing. GAP-001 and GAP-002.
 
-<!-- FILL:versioning | DISCOVER: existing release tags, deployment pipeline, backward-compatibility requirements, and source status. | ACCEPT: explicit version/upgrade policy, not an invented number. -->
-**Versioning / updates:** {{FILL:versioning}}
+**Versioning / updates:** No library version or published release has been established. Select versioning and pinning after source and consumer contracts are investigated (GAP-002).
 
-<!-- FILL:rollback | DISCOVER: existing release or revision rollback pathway. | ACCEPT: tested recovery method or explicit unverified GAP, not merely 'git revert'. -->
-**Recovery and rollback:** {{FILL:rollback}}
+**Recovery and rollback:** No library release rollback has been tested. Reviewable source changes are preserved in Git; artifact rollback is GAP-002.
 
 ## Release acceptance
 - Actual source and intended release bytes are inventoried, reviewed and hashed.
